@@ -1,7 +1,6 @@
 class Solution {
     public int findNumbers(int[] nums) {
-        
-        int max_dig=0;
+        int max=0;
         for(int i =0;i<nums.length;i++){
             int count=0;
             while(nums[i]>0){
@@ -9,9 +8,9 @@ class Solution {
                 count++;
             }
             if(count%2==0){
-                max_dig++;
+                max++;
             }
         }
-        return max_dig;
+        return max;
     }
 }
