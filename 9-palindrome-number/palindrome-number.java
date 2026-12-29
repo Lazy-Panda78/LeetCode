@@ -3,9 +3,9 @@ class Solution {
         int dup=x;
         int rem =0;
         while(x>0){
-            int res=x%10;
+            int dig=x%10;
+            rem = rem * 10 + dig;
             x=x/10;
-            rem = rem * 10 + res;
         }
         if(rem == dup) return true;
         else return false;
