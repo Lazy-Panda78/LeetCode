@@ -2,8 +2,8 @@ class Solution {
     public int maxSubArray(int[] nums) {
         int max_sum = nums[0];
             int sum =0;
-            for(int j=0;j<nums.length;j++){
-                sum += nums[j];
+            for(int i : nums){
+                sum += i;
                 max_sum = Math.max(sum , max_sum);
                 if(sum < 0){
                     sum = 0;
